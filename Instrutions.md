@@ -2,7 +2,7 @@
 
 - Read the [Instructions](#instructions) below in order to learn how to launch EasyLOU and connect it to Aria
 - Take a look at the scripts provided with the [Examples/](Examples/) folder extracted from the zipped release archive
-- Take a look at the available [Commands](COMMANDS.md) and [Variables](VARIABLES.md)
+- Take a look at the available [Commands](Commands) and [Variables](Variables) pages
 - Learn some [Lua](https://www.lua.org/manual/5.2/)
 - Enjoy!
 
