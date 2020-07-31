@@ -88,7 +88,29 @@ LOBJECTID: The last ObjectID.
 
 ## Find  
 
-  
+The following variables are to be treated as Arrays (or Tables, in Lua) since EasyLOU 1.0.0.29.
+
+Here are few examples on how to use them:
+
+```
+FindItem("book")
+
+if FINDITEMID == "N/A" then
+	print("No items found!")
+else
+	print("Total items found: " .. #FINDITEMID)
+
+	print("First item: " .. FINDITEMID[1])
+
+	print("Last item: " .. FINDITEMID[#FINDITEMID])
+
+	print("Items list:")
+	for v in FINDITEMID do
+	  print(v)
+	end
+
+end
+```
 
 FINDITEMID: Comma separated list of the ObjectID of all the found items.  
 
