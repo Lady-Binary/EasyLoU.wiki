@@ -184,6 +184,8 @@ MAINCAMERAMASK: Unity related. The current main camera mask. If 0, no rendering 
 
 TARGETTYPE: The current target type. Can be None, Attack, ServerLoc, ServerAnyObj, or ServerDynObj.  
 
+TARGETLOADING: True when the target is still loading (e.g. while casting spells), false otherwise.
+
 CLICKWINDOWX: The X screen coordinate of the last mouse click on the Client window. 0 is at the far left.  
 
 CLICKWINDOWY: The Y screen coordinate of the last mouse click on the Client window3. 0 is at the far bottom.  
