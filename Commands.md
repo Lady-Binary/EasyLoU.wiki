@@ -18,6 +18,7 @@ Commands are not in alphabetic order. Rather, they are (somewhat) grouped by fun
 - [TargetLoc](#TargetLoc)
 - [LastTarget](#LastTarget)
 - [TargetSelf](#TargetSelf)
+- [WaitForTarget](#WaitForTarget)
 - [AttackSelected](#AttackSelected)
 - [UseSelected](#UseSelected)
 - [ContextMenu](#ContextMenu)
@@ -184,6 +185,13 @@ Parameters:
 None.
 
 Execute the TargetSelf macro.
+
+## WaitForTarget
+
+Parameters:
+- timeout in milliseconds, optional, default is 5000 (i.e. 5 seconds.).
+
+Wait for the cursor to change into a target, or for the timeout to elapse, whichever occurs first.
 
 ## AttackSelected
 
