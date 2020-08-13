@@ -230,8 +230,6 @@ MOUSEOVERUIY: Y coordinate of the UI element at the current mouse position.
 
 CLICKPERID: ObjectID of the permanent object last clicked. Useful for Trees and Rocks.  
 
-CLICKNAME: Name of the object last clicked. Useful for pretty much any item.  
-
 CLICKOBJID: ObjectID of the object last clicked. Useful for pretty much any item.  
 
 CLICKOBJNAME: Name of the object last clicked. Useful for pretty much any item. Alternative approach.  
