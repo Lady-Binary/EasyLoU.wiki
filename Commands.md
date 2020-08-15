@@ -40,6 +40,7 @@ Commands are not in alphabetic order. Rather, they are (somewhat) grouped by fun
 - [SetTargetFrameRate](#SetTargetFrameRate)
 - [SetVSyncCount](#SetVSyncCount)
 - [SetMainCameraMask](#SetMainCameraMask)
+- [ResetVars](#ResetVars)
 
 
 ## FindItem
@@ -411,3 +412,10 @@ Set the given camera mask.
 If 0, will competely disable the rendering (CPU and GPU reduced usage).  
 If -1, will re-enable the rendering (CPU and GPU high usage).  
 Handy for multiboxing.  
+
+## ResetVars
+
+Parameters:
+- None.
+
+Reset EasyLOU state variables such as FIND variables, etc.
