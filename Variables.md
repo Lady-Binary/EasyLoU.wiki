@@ -5,10 +5,17 @@ Variables are not in alphabetic order. Rather, they are (somewhat) grouped by fu
 
 ## Character Info  
 
+BACKPACKID: The ObjectID of the player's backpack, to be used with FindItem() etc.  
+
+CHARBUFFS: Array of buffs/debuffs curently applied to the player.  
   
-CHARNAME: The player's name.  
+CHARDIR: The direction the player is facing.  
+
+CHARGHOST: True if the player is dead.  
 
 CHARID: The ObjectID of the player.  
+
+CHARNAME: The player's name.  
 
 CHARPOSX: The x coordinate of the current location of the player.  
 
@@ -16,41 +23,32 @@ CHARPOSY: The y coordinate of the current location of the player.
 
 CHARPOSZ: The z coordinate of the current location of the player.  
 
-CHARDIR: The direction the player is facing.  
-
 CHARSTATUS: Contains G if player is in combat mode. Contains A if the player is frozen (i.e. casting).   
 
-CHARGHOST: True if the player is dead.  
-
-BACKPACKID: The ObjectID of the player's backpack.  
-
-BACKPACKWEIGHT: The total weight of the player's backpack.  
-
-HEADID: The ObjectID of the object equipped on the head slot.  
-
-HEADNAME: The Name of the object equipped on the head slot.  
+CHARWEIGHT: The total weight of the player's backpack.  
 
 CHESTID: The ObjectID of the object equipped on the chest slot.  
 
 CHESTNAME: The Name of the object equipped on the chest slot.  
 
+HEADID: The ObjectID of the object equipped on the head slot.  
+
+HEADNAME: The Name of the object equipped on the head slot.  
+
 LEGSID: The ObjectID of the object equipped on the legs slot.  
 
 LEGSNAME: The Name of the object equipped on the legs slot.  
-
-RIGHTHANDID: The ObjectID of the object equipped on the right hand slot.  
-
-RIGHTHANDNAME: The Name of the object equipped on the right hand slot.  
 
 LEFTHANDID: The ObjectID of the object equipped on the left hand slot.  
 
 LEFTHANDNAME: The Name of the object equipped on the left hand slot.  
 
-  
+RIGHTHANDID: The ObjectID of the object equipped on the right hand slot.  
+
+RIGHTHANDNAME: The Name of the object equipped on the right hand slot.  
+
 
 ## Status Bar  
-
-  
 
 STR: The player's str stat.  
 
