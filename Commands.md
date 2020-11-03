@@ -32,8 +32,10 @@ Commands are not in alphabetic order. Rather, they are (somewhat) grouped by fun
 - [Login](#Login)
 - [SelectServer](#SelectServer)
 - [CharacterSelect](#CharacterSelect)
-- [FindPanel](#FindPanel)
 - [FindButton](#FindButton)
+- [FindInput](#FindInput)
+- [FindLabel](#FindLabel)
+- [FindPanel](#FindPanel)
 - [ClickButton](#ClickButton)
 - [GetTooltip](#GetTooltip)
 - [SetInput](#SetInput)
@@ -331,9 +333,10 @@ Parameters:
 
 FindPanel will search for all the panels whose Name contains the given string.
 
-### Example
+### Example(s)
 
-FindPanel("Tracking") *result is stored in FINDPANELID*
+FindPanel() *all panels will be listed in variable FINDPANEL*
+FindPanel("Tracking") *all panels containing the word Tracking will be listed in variable FINDPANEL*
 
 ## FindButton
 
@@ -351,7 +354,7 @@ If X and Y are provided, FindButton will search within the provided Panel all th
 ### Example
 
   - FindButton("CraftingWindow", "favorites")
-  - ClickButton("CraftingWindow", FINDBUTTONNAME)
+  - ClickButton("CraftingWindow", FINDBUTTON[1].NAME)
 
 
 ## ClickButton
@@ -365,7 +368,7 @@ Trigger a click event on the button having the name specified and contained in t
 ### Example
 
   - FindPanel("Tracking")
-  - ClickButton(FINDPANELID, "0")
+  - ClickButton(FINDPANEL[1].ID, "0")
 
 ## GetTooltip
 
