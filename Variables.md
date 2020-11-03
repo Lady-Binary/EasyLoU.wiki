@@ -88,57 +88,47 @@ LOBJECTID: The last ObjectID.
 
 ## Find  
 
-The following variables are to be treated as Arrays (or Tables, in Lua) since EasyLOU 1.0.0.29.
+FINDBUTTON: Array of all the buttons found by the FindButton() command. For each button, the following variables will be populated:  
+FINDBUTTON[i].NAME: Name of the button, to be used with ClickButton().
+FINDBUTTON[i].TEXT: Text of the button, if any text is present.  
 
-Here are few examples on how to use them:
+FINDITEM: Array of all the items found by the FindItem() command. For each item, the following variables will be populated:  
+FINDITEM[i].DISTANCE: Distance of the item from the player.  
+FINDITEM[i].CNTID: ContainerID of the item.  
+FINDITEM[i].ID: ObjectID of the item.  
+FINDITEM[i].NAME: DisplayName of the item.  
+FINDITEM[i].X: X coordinate of the item.  
+FINDITEM[i].Y: Y coordinate of the item.  
+FINDITEM[i].Z: Z coordinate of the item.  
 
-```
-FindItem("book")
+FINDLABEL: Array of all the labels found by the FindLabel() command. For each label, the following variables will be populated:  
+FINDLABEL[i].NAME: Name of the label, to be used with ClickButton() if the label is clickable.
+FINDLABEL[i].TEXT: Text of the label, if any text is present.  
 
-if FINDITEMID == "N/A" then
-	print("No items found!")
-else
-	print("Total items found: " .. #FINDITEMID)
+FINDMOBILE: Array of all the mobiles found by the FindMobile() command. For each mobile, the following variables will be populated:  
+FINDMOBILE[i].DISTANCE: Distance of the mobile from the player.  
+FINDMOBILE[i].HP: HP of the mobile. 
+FINDMOBILE[i].ID: ObjectID of the mobile.  
+FINDMOBILE[i].NAME: DisplayName of the mobile.  
+FINDMOBILE[i].TYPE: Type of the mobile (e.g. Friendly, etc)  
+FINDMOBILE[i].X: X coordinate of the mobile.  
+FINDMOBILE[i].Y: Y coordinate of the mobile.  
+FINDMOBILE[i].Z: Z coordinate of the mobile.  
 
-	print("First item: " .. FINDITEMID[1])
+FINDPANEL: Array of all the panels found by the FindPanel() command. For each panel, the following variables will be populated:  
+FINDPANEL[i].ID: Id of the panel, to be used with ClickButton(), FindLabel(), etc..
 
-	print("Last item: " .. FINDITEMID[#FINDITEMID])
-
-	print("Items list:")
-	for v in FINDITEMID do
-	  print(v)
-	end
-
-end
-```
-
-FINDITEMID: Array of ObjectID of all the found items.  
-
-FINDITEMNAME: Array of the Names of all the found items.  
-
-FINDITEMCNTID: Array of the ObjectID of the containers of all the found items.  
-
-FINDPANELID: Array of the PanelID of all the panels found.  
-
-FINDBUTTONNAME: Array of the Names of all the buttons found.  
-
-FINDBUTTONID: Array of the Texts of all the buttons found.  
-
-FINDLABELNAME: Array of the Names of all the labels found.  
-
-FINDLABELID: Array of the Texts of all the labels found.  
-
-FINDGAMEOBJECTID: Array of the ID of all the panels found.  
-
-FINDMOBILEID: Array of the ObjectID of all the found mobiles.  
-
-FINDMOBILENAME: Array of the Name of all the found mobiles.  
-
-FINDMOBILEHP: Array of the HP of all the found mobiles.  
-
-FINDMOBILEDIST: Array of the distances of all the found mobiles.  
-
-FINDMOBILETYPE: Array of the tyoe of all the found mobiles.  
+FINDPERMANENT: Array of all the permanent objects found by the FindPermanent() command. For each permanent object, the following variables will be populated:  
+FINDPERMANENT[i].COLOR: Color of the permanent object.    
+FINDPERMANENT[i].DISTANCE: Distance of the permanent object from the player.  
+FINDPERMANENT[i].ID: ObjectID of the permanent object.  
+FINDPERMANENT[i].NAME: DisplayName of the permanent object.  
+FINDPERMANENT[i].STONESTATE: If the permanent object is a stone, state of the stone.  
+FINDPERMANENT[i].TEXTURE: Texture of the permanent object.    
+FINDPERMANENT[i].TREESTATE: If the permanent object is a tree, state of the tree.  
+FINDPERMANENT[i].X: X coordinate of the permanent object.  
+FINDPERMANENT[i].Y: Y coordinate of the permanent object.  
+FINDPERMANENT[i].Z: Z coordinate of the permanent object.  
 
 MONSTERSID: Array of ObjectID of the monsters in the nearby.  
 
