@@ -43,6 +43,10 @@ Commands are not in alphabetic order. Rather, they are (somewhat) grouped by fun
 - [SetVSyncCount](#SetVSyncCount)
 - [SetMainCameraMask](#SetMainCameraMask)
 - [ResetVars](#ResetVars)
+- [RegisterHotKey](#RegisterHotKey)
+- [OnHotKey](#OnHotKey)
+- [IsHotKeyDown](#IsHotKeyDown)
+
 
 
 ## FindItem
@@ -422,3 +426,89 @@ Parameters:
 - None.
 
 Reset EasyLOU state variables such as FIND variables, etc.
+
+## RegisterHotKey
+
+Parameters:
+- Key: string, taken from the following list:  
+
+```"backspace", "delete", "tab", "clear", "return", "pause", "escape", "space", "[0]", "[1]", "[2]", "[3]", "[4]", "[5]", "[6]", "[7]", "[8]", "[9]", "[.]", "[/]", "[*]", "[-]", "[+]", "equals", "enter", "up", "down", "right", "left", "insert", "home", "end", "pageup", "pagedown", "f1", "f2", "f3", "f4", "f5", "f6", "f7", "f8", "f9", "f10", "f11", "f12", "f13", "f14", "f15", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "-", "=", "!", "@", "#", "$", "%", "^", "&", "*", "(", ")", "_", "+", "[", "]", "`", "{", "}", "~", ";", "'", "\\", ":", "\", ""|", "", ".", "/", "<", ">", "?", "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v", "w", "x", "y", "z", "numlock", "capslock", "scrolllock", "rightshift", "leftshift", "rightctrl", "leftctrl", "rightalt", "leftalt", "rightcmd", "leftcmd", "rightsuper", "leftsuper", "altgr", "compose", "help", "printscreen", "sysreq", "break", "menu", "power", "euro", "undo"```
+
+Register a hotkey that should be listened to.
+
+## OnHotKey
+
+Parameters:
+- Key: string, see RegisterHotKey.
+
+Returns true if the hotkey has been pressed. NOTE: this will fire only once per keypress.
+
+### Examples
+
+```
+RegisterHotKey("f1")
+RegisterHotKey("f2")
+RegisterHotKey("f3")
+
+while true do
+	if OnHotKey("f1") then
+		Say("Hi")
+	end
+	if OnHotKey("f2") then
+		Say("Hey")
+	end
+	if OnHotKey("f3") then
+		Say("Hello")
+	end
+end
+```
+
+```
+RegisterHotKey("f1")
+RegisterHotKey("f2")
+RegisterHotKey("f3")
+
+while true do
+	if OnHotKey("f1") then
+		CastHealSelf()
+	end
+	if OnHotKey("f2") then
+		CastCureSelf()
+	end
+	if OnHotKey("f3") then
+		CastArchCureSelf()
+	end
+end
+```
+
+
+## IsHotKeyDown
+
+Parameters:
+- Key: string, see RegisterHotKey.
+
+Returns true if the hotkey is currently being pressed. NOTE: this will keep firing until the key is down.
+
+### Examples
+
+```
+RegisterHotKey("f1")
+RegisterHotKey("f2")
+RegisterHotKey("f3")
+
+while true do
+	if IsHotKeyDown("f1") then
+		Say("Fire F1!!!")
+	end
+	if OnHotKey("f2") then
+		Say("Fire F2!!!")
+	end
+	if OnHotKey("f3") then
+		Say("Fire F3!!!")
+	end
+end
+```
+
+
+
+
