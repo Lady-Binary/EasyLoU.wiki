@@ -399,7 +399,7 @@ If X and Y are provided, FindButton will search within the provided Panel all th
 ```lua
 FindButton("CraftingWindow", "favorites")
 ClickButton("CraftingWindow", FINDBUTTON[1].NAME)
-```lua
+```
 
 ## ClickButton
 
