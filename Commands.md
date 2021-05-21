@@ -63,8 +63,12 @@ If Item is a string, FindItem will search for all the dynamic objects whose Name
 If ContainerID is given, FindItem will only search within the container having the given ObjectId.
 
 ### Examples
-  - FindItem("hatchet") *finds all hatchets and stores the result in FINDITEM*
-  - FindItem("hatchet",BACKPACKID) *finds all hatchet in your backpack and stores the result in FINDITEM*
+```lua
+FindItem("hatchet") -- finds all hatchets and stores the result in FINDITEM
+```
+```lua
+FindItem("hatchet",BACKPACKID) -- finds all hatchet in your backpack and stores the result in FINDITEM
+```
 
 ## FindPermanent
 
@@ -78,7 +82,9 @@ If Permanent is a number, FindPermanent will search for a permanent object havin
 If Permanent is a string, FindPermanent will search for all the permanent objects whose Name contains the given string.
 
 ### Examples
-  - FindPermanent("tree") *finds all trees and stores the result in FINDITEM*
+```lua
+FindPermanent("tree") -- finds all trees and stores the result in FINDITEM
+```
 
 ## Key
 
@@ -101,7 +107,10 @@ Likewise, if the location is too far from the current position than just a coupl
 A sleep() command may be desired after the call to Move() to allow the character time to walk to the location.
 
 ### Examples
-  - Move(500,30,1000) *moves to word coordinates 500,30,1000*
+
+```lua
+  - Move(500,30,1000) -- moves to word coordinates 500,30,1000
+```
 
 ## Stop
 
@@ -119,7 +128,9 @@ The journal will be scanned, and it will return the first entry that immediately
 If the timestamp provided is equal to 0, it will return the very first message of the journal.  
 
 ### Examples
-  - ScanJournal(TIME) *reads the latest entry of the journal*
+```lua
+ScanJournal(TIME) -- reads the latest entry of the journal
+```
 
 ## Macro
 
@@ -132,8 +143,12 @@ Primary action (usually bound to Q) is usually 27.
 Secondary action (usually bound to E) is usually 28.  
 
 ### Examples
-  - Macro(0) *presses first hotbar button*
-  - Macro(10) *presses first hotbar button on second bar*
+```lua
+Macro(0) -- presses first hotbar button
+```
+```lua
+Macro(10) -- presses first hotbar button on second bar
+```
 
 ## Say
 
@@ -165,8 +180,10 @@ Parameters:
 Targets a dynamic object (i.e. an item, or a mobile).
 
 ### Examples
-  - FindItem("bear") 
-  - TargetDynamic(FINDITEM[1].ID)
+```lua
+FindItem("bear") 
+TargetDynamic(FINDITEM[1].ID)
+```
 
 ## TargetPermanent
 
@@ -176,8 +193,10 @@ Parameters:
 Targets a permanent object (i.e. a rock, or a tree).
 
 ### Examples
-  - FindPermanent("tree") 
-  - TargetPermanent(FINDITEM[1].ID)
+```lua
+FindPermanent("tree") 
+TargetPermanent(FINDITEM[1].ID)
+```
 
 ## TargetLoc
 
@@ -274,9 +293,10 @@ To be used in conjunction with Drag.
 Drops the currently dragged item into the given ContainerID.
 
 ### Example
-   
-  - Drag(itemId)
-  - Dropc(BACKPACKID)
+```lua
+Drag(itemId)
+Dropc(BACKPACKID)
+```
 
 ## Dropg
 
@@ -356,9 +376,10 @@ Parameters:
 FindPanel will search for all the panels whose Name contains the given string.
 
 ### Example(s)
-
-FindPanel() *all panels will be listed in variable FINDPANEL*
-FindPanel("Tracking") *all panels containing the word Tracking will be listed in variable FINDPANEL*
+```lua
+FindPanel() -- all panels will be listed in variable FINDPANEL
+FindPanel("Tracking") -- all panels containing the word Tracking will be listed in variable FINDPANEL
+```
 
 ## FindButton
 
@@ -375,9 +396,10 @@ If X and Y are provided, FindButton will search within the provided Panel all th
 
 ### Example
 
-  - FindButton("CraftingWindow", "favorites")
-  - ClickButton("CraftingWindow", FINDBUTTON[1].NAME)
-
+```lua
+FindButton("CraftingWindow", "favorites")
+ClickButton("CraftingWindow", FINDBUTTON[1].NAME)
+```lua
 
 ## ClickButton
 
@@ -388,9 +410,10 @@ Parameters:
 Trigger a click event on the button having the name specified and contained in the specified panel.  Mouse over the button needed, and the ButtonName will be stored in the MOUSEOVERUINAME variable
 
 ### Example
-
-  - FindPanel("Tracking")
-  - ClickButton(FINDPANEL[1].ID, "0")
+```lua
+FindPanel("Tracking")
+ClickButton(FINDPANEL[1].ID, "0")
+```
 
 ## GetTooltip
 
@@ -400,9 +423,10 @@ Parameters:
 Gets the tooltip data of an object.  Each line of the tooltip is split with a '|' character and stored in the TOOLTIPTEXT variable.
 
 ### Example
-
-  - FindItem("Chest");
-  - GetTooltip(FINDITEM[1].ID);
+```lua
+FindItem("Chest")
+GetTooltip(FINDITEM[1].ID)
+```
 
   
 ## SetInput
@@ -463,7 +487,7 @@ Returns true if the hotkey has been pressed. NOTE: this will fire only once per 
 
 ### Examples
 
-```
+```lua
 RegisterHotKey("f1")
 RegisterHotKey("f2")
 RegisterHotKey("f3")
@@ -481,7 +505,7 @@ while true do
 end
 ```
 
-```
+```lua
 RegisterHotKey("f1")
 RegisterHotKey("f2")
 RegisterHotKey("f3")
@@ -509,7 +533,7 @@ Returns true if the hotkey is currently being pressed. NOTE: this will keep firi
 
 ### Examples
 
-```
+```lua
 RegisterHotKey("f1")
 RegisterHotKey("f2")
 RegisterHotKey("f3")
