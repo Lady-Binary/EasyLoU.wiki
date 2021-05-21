@@ -64,7 +64,7 @@ If ContainerID is given, FindItem will only search within the container having t
 
 ### Examples
   - FindItem("hatchet") *finds all hatchets and stores the result in FINDITEMID*
-  - FindItem("hatchet",tonumber(BACKPACKID)) *finds all hatchet in your backpack and stores the result in FINDITEMID*
+  - FindItem("hatchet",BACKPACKID) *finds all hatchet in your backpack and stores the result in FINDITEMID*
 
 ## FindPermanent
 
@@ -100,6 +100,9 @@ Please note that pathfinding will be used, but if there are obstacles such as do
 Likewise, if the location is too far from the current position than just a couple of screens, the action will probably fail and character will stay at the original position.  
 A sleep() command may be desired after the call to Move() to allow the character time to walk to the location.
 
+### Examples
+  - Move(500,30,1000) *moves to word coordinates 500,30,1000*
+
 ## Stop
 
 Parameters:  
@@ -115,6 +118,9 @@ Parameters:
 The journal will be scanned, and it will return the first entry that immediately follows the given timestamp.  
 If the timestamp provided is equal to 0, it will return the very first message of the journal.  
 
+### Examples
+  - ScanJournal(TIME) *reads the latest entry of the journal*
+
 ## Macro
 
 Parameters:
@@ -124,6 +130,10 @@ It will execute the given macro.
 Macros dropped on the left bar are usually from 0-27.  
 Primary action (usually bound to Q) is usually 27.  
 Secondary action (usually bound to E) is usually 28.  
+
+### Examples
+  - Macro(0) *presses first hotbar button*
+  - Macro(10) *presses first hotbar button on second bar*
 
 ## Say
 
@@ -156,7 +166,7 @@ Targets a dynamic object (i.e. an item, or a mobile).
 
 ### Examples
   - FindItem("bear") 
-  - TargetDynamic(tonumber(FINDITEMID))
+  - TargetDynamic(FINDITEM[1].ID)
 
 ## TargetPermanent
 
@@ -167,7 +177,7 @@ Targets a permanent object (i.e. a rock, or a tree).
 
 ### Examples
   - FindPermanent("tree") 
-  - TargetPermanent(tonumber(FINDITEMID))
+  - TargetPermanent(FINDITEM[1].ID)
 
 ## TargetLoc
 
@@ -218,8 +228,7 @@ Use the given ObjectID. It is the equivalent of Double Clicking the object.
 
 ```lua
 FindItem("cotton")
-local cotton_id = ExtractFirstId(FINDITEMID)
-UseSelected(cotton_id)
+UseSelected(FINDITEM[1].ID)
 ```
 
 ## ContextMenu
@@ -233,19 +242,19 @@ Triggers the given Context Menu command on the given object.
 ### Examples
    
  ```lua
-ContextMenu(CHARID,"Dismount")
+ContextMenu(CHARID, "Dismount")
 ```
 
  ```lua
- ContextMenu(CHARID,"Power Hour")
+ ContextMenu(CHARID, "Power Hour")
 ```
 
  ```lua
- ContextMenu(FINDITEMID,"Split Stack")
+ ContextMenu(FINDITEM[1].ID, "Split Stack")
 ```
 
  ```lua
- ContextMenu(FINDITEMCNTID,"Stack Contents")
+ ContextMenu(FINDITEM[1].CNTID, "Stack Contents")
 ```
 
 
@@ -267,7 +276,7 @@ Drops the currently dragged item into the given ContainerID.
 ### Example
    
   - Drag(itemId)
-  - Dropc(tonumber(BACKPACKID))
+  - Dropc(BACKPACKID)
 
 ## Dropg
 
@@ -288,6 +297,15 @@ Parameters:
 Useful for searching mobs, npcs, etc.  
 If Mobile is a number, FindMobile will search for a mobile object having the given id.  
 If Mobile is a string, FindMobile will search for all the mobile objects whose Name contains the given string.  
+
+### Examples
+
+```lua
+FindMobile("dragon")
+if FINDMOBILE then
+    Say("OMG A DRAGON!")
+end
+```
 
 ## FindGameObject
 
@@ -384,7 +402,7 @@ Gets the tooltip data of an object.  Each line of the tooltip is split with a '|
 ### Example
 
   - FindItem("Chest");
-  - GetTooltip(FINDITEMID);
+  - GetTooltip(FINDITEM[1].ID);
 
   
 ## SetInput
