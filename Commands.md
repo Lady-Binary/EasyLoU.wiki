@@ -109,7 +109,7 @@ A sleep() command may be desired after the call to Move() to allow the character
 ### Examples
 
 ```lua
-  - Move(500,30,1000) -- moves to word coordinates 500,30,1000
+Move(500,30,1000) -- moves to word coordinates 500,30,1000
 ```
 
 ## Stop
