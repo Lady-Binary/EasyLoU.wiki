@@ -63,8 +63,8 @@ If Item is a string, FindItem will search for all the dynamic objects whose Name
 If ContainerID is given, FindItem will only search within the container having the given ObjectId.
 
 ### Examples
-  - FindItem("hatchet") *finds all hatchets and stores the result in FINDITEMID*
-  - FindItem("hatchet",BACKPACKID) *finds all hatchet in your backpack and stores the result in FINDITEMID*
+  - FindItem("hatchet") *finds all hatchets and stores the result in FINDITEM*
+  - FindItem("hatchet",BACKPACKID) *finds all hatchet in your backpack and stores the result in FINDITEM*
 
 ## FindPermanent
 
@@ -78,7 +78,7 @@ If Permanent is a number, FindPermanent will search for a permanent object havin
 If Permanent is a string, FindPermanent will search for all the permanent objects whose Name contains the given string.
 
 ### Examples
-  - FindPermanent("tree") *finds all trees and stores the result in FINDITEMID*
+  - FindPermanent("tree") *finds all trees and stores the result in FINDITEM*
 
 ## Key
 
