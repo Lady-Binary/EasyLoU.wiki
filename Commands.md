@@ -562,14 +562,14 @@ end
 Parameters:
 - ScriptName: string, the name of a script.
 
-Starts the script.
+Start the script.
 
 ## PlayAllScripts
 
 Parameters:
 None.
 
-Starts all the scripts.
+Start all the scripts.
 
 ## PauseScript
 
