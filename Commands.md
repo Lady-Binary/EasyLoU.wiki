@@ -46,6 +46,12 @@ Commands are not in alphabetic order. Rather, they are (somewhat) grouped by fun
 - [RegisterHotKey](#RegisterHotKey)
 - [OnHotKey](#OnHotKey)
 - [IsHotKeyDown](#IsHotKeyDown)
+- [PlayScript](#PlayScript)
+- [PlayAllScripts](#PlayAllScripts)
+- [PauseScript](#PauseScript)
+- [StopScript](#StopScript)
+- [StopAllScripts](#StopAllScripts)
+- [StopAllScriptsButThis](#StopAllScriptsButThis)
 
 
 
@@ -550,6 +556,48 @@ while true do
 	end
 end
 ```
+
+## PlayScript
+
+Parameters:
+- ScriptName: string, the name of a script.
+
+Starts the script.
+
+## PlayAllScripts
+
+Parameters:
+None.
+
+Starts all the scripts.
+
+## PauseScript
+
+Parameters:
+- ScriptName: string, the name of a script.
+
+Pause the script.
+
+## StopScript
+
+Parameters:
+- ScriptName: string, the name of a script.
+
+Stop the script.
+
+## StopAllScripts
+
+Parameters:
+None.
+
+Stop all the scripts.
+
+## StopAllScriptsButThis
+
+Parameters:
+None.
+
+Stop all the scripts except the current one.
 
 
 
