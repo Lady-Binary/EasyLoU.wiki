@@ -150,11 +150,11 @@ CLIXRES: Client X resolution.
 
 CLIYRES:  Client Y resolution.
 
-
 FULLSCREEN: If true, Client is in full screen mode.
 
-
 CLIGAMESTATE: Login, Loading or Game.
+
+LOUVER: Injected LoU.dll version.  
 
 SERVER: Server address.
 
