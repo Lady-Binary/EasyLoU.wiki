@@ -1,4 +1,5 @@
 **Download Visual Studio Community and .NET framework 4.7.2**
+
 **Download GitHub Desktop (https://desktop.github.com/)**
 
 **In GitHub Desktop, Clone the repository somewhere:**
