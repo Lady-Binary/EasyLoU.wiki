@@ -7,7 +7,7 @@
 ![image](https://user-images.githubusercontent.com/24297919/220137113-d7d79900-992b-4448-8dfc-84ecc258a0e4.png)
 ![image](https://user-images.githubusercontent.com/24297919/220137371-85de3f2f-d68d-4fb2-8646-62467b585396.png)
 
-**After it's cloned, copy all the libraries from your LOU installation folder to the LoU/libs/ folder:**
+**After it's cloned, copy all the libraries in LoU/lib/libraries.txt from your LOU installation folder to the LoU/libs/ folder:**
 
 ![image](https://user-images.githubusercontent.com/24297919/220137702-cbe947c6-2d02-4471-9d5d-dbad661b2514.png)
 
